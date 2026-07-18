@@ -40682,5 +40682,12 @@
     "author": "zhangyuting",
     "description": "Local-first task execution, focus sessions, reviews, and reusable experience. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "879076256/task-companion"
+  },
+  {
+    "id": "obsidian-llm-token-count",
+    "name": "LLM Token Count",
+    "author": "William Hardesty",
+    "description": "Accurate LLM token counts (GLM/GPT/Qwen/DeepSeek exact, Claude/Gemini approx) in the status bar.",
+    "repo": "hardes11/obsidian-llm-token-count"
   }
 ]
