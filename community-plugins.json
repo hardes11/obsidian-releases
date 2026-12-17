@@ -82675,5 +82675,12 @@
     "author": "Taiga Koizumi",
     "description": "Batch-shift task and schedule dates forward or backward, rebase to an anchor date, skip weekends, and preview every change with Undo. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "taigakoizumi/date-shift"
+  },
+  {
+    "id": "mcp-bridge",
+    "name": "MCP Bridge",
+    "author": "William Hardesty",
+    "description": "Embedded dual-transport MCP server exposing vault files, metadata, backlinks, Dataview, Graph-RAG, and LLM token counting.",
+    "repo": "hardes11/obsidian-mcp"
   }
 ]
